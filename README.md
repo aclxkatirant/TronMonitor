@@ -108,4 +108,4 @@ npm run typecheck && npm run lint && npm run build
 
 ## Lisans
 
-TronMonitor, [MIT Lisansı](LICENSE) ile dağıtılır.
+TronMonitor, [MIT Lisansı](LICENSE) ile dağıtılır. :)
